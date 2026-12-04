@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Vision-Language Alignment | Federico Baldassarre</title><link>https://baldassarrefe.github.io/tags/vision-language-alignment/</link><atom:link href="https://baldassarrefe.github.io/tags/vision-language-alignment/index.xml" rel="self" type="application/rss+xml"/><description>Vision-Language Alignment</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate><image><url>https://baldassarrefe.github.io/media/icon_hu_17b72d8c15e8386d.png</url><title>Vision-Language Alignment</title><link>https://baldassarrefe.github.io/tags/vision-language-alignment/</link></image><item><title>Clipstral: Image, Video, and Multilingual Text Embedder</title><link>https://baldassarrefe.github.io/publications/clipstral-2026/</link><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate><guid>https://baldassarrefe.github.io/publications/clipstral-2026/</guid><description>&lt;h1 id="clipstral---"&gt;Clipstral 📝 📸 🎥&lt;/h1&gt;
+&lt;p&gt;Mistral Multimodal Embed (codename &lt;strong&gt;Clipstral&lt;/strong&gt;) is a 1.24B-parameter open-weight model
+that embeds images, videos, and multilingual text into a shared 1,024-dimensional space.
+The same embeddings support multimodal retrieval, zero-shot classification, and dataset curation.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Native-resolution vision:&lt;/strong&gt; images are processed at their native aspect ratio, with consistent performance across resolutions.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Video understanding:&lt;/strong&gt; a lightweight spatio-temporal encoder attends jointly to patch tokens from all video frames.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Long, multilingual text:&lt;/strong&gt; the text encoder supports descriptions of arbitrary length in many languages.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Among the open-weight models up to 4B parameters in our evaluation, Clipstral leads
+on image and video retrieval and ranks second on image and video classification.&lt;/p&gt;
+&lt;p&gt;For videos, the shared vision transformer first encodes each frame independently.
+A lightweight, four-layer &lt;strong&gt;spatio-temporal encoder&lt;/strong&gt; with 3D rotary position embeddings
+then attends jointly to the patch tokens from all frames, allowing any location in one
+frame to interact with any location in another. Max pooling over the output tokens
+produces a single representation, which is projected into the shared embedding space.
+This captures spatial and temporal relationships without the cost of applying
+full space-time attention throughout the vision backbone.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://baldassarrefe.github.io/publications/clipstral-2026/architecture.png"
+alt="Clipstral image and video paths: a shared ViT encodes images or individual video frames; video patch tokens pass through a spatio-temporal encoder before max pooling."&gt;&lt;figcaption&gt;
+&lt;p&gt;Clipstral&amp;rsquo;s image and video paths. The video encoder attends jointly to patch tokens from all frames before pooling them into a single embedding.&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;See the
+for implementation, training, and evaluation details.&lt;/p&gt;
+&lt;p&gt;Read the
+,
+download the
+,
+or try the examples and demo in the
+.&lt;/p&gt;</description></item><item><title>DINOv2 Meets Text: A Unified Framework for Image- and Pixel-Level Vision-Language Alignment</title><link>https://baldassarrefe.github.io/publications/dino-txt-cvpr-2025/</link><pubDate>Wed, 11 Jun 2025 00:00:00 +0000</pubDate><guid>https://baldassarrefe.github.io/publications/dino-txt-cvpr-2025/</guid><description>&lt;!-- Example of zero-shot segmentation using DINO.txt: --&gt;
+&lt;!-- &lt;figure&gt;&lt;img src="https://baldassarrefe.github.io/publications/dino-txt-cvpr-2025/zero-shot-segmentation.png"
+alt="Zero-shot segmentation using DINO.txt"&gt;&lt;figcaption&gt;
+&lt;p&gt;Zero-shot segmentation using DINO.txt&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+--&gt;
+&lt;h2 id="twitter-thread"&gt;Twitter thread&lt;/h2&gt;
+&lt;blockquote class="twitter-tweet"&gt;&lt;p lang="en" dir="ltr"&gt;DINOv2 meets text at &lt;a href="https://x.com/hashtag/CVPR?src=hash&amp;amp;ref_src=twsrc%5Etfw"&gt;#CVPR&lt;/a&gt; 2025! Why choose between high-quality DINO features and CLIP-style vision-language alignment? Pick both with dino.txt 🦖📖&lt;br&gt;&lt;br&gt;We align frozen DINOv2 features with text captions, obtaining both image-level and patch-level alignment at a minimal cost. [1/N] &lt;a href="https://t.co/7BTwLxqXNG"&gt;pic.twitter.com/7BTwLxqXNG&lt;/a&gt;&lt;/p&gt;&amp;mdash; Federico Baldassarre (@BaldassarreFe) &lt;a href="https://x.com/BaldassarreFe/status/1933975376377892974?ref_src=twsrc%5Etfw"&gt;June 14, 2025&lt;/a&gt;&lt;/blockquote&gt;
+&lt;script async src="https://platform.x.com/widgets.js" charset="utf-8"&gt;&lt;/script&gt;
+&lt;h2 id="video-presentation"&gt;Video presentation&lt;/h2&gt;
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
+&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/qNsAgsvhbw4?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
+&lt;/div&gt;</description></item></channel></rss>

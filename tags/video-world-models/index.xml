@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Video World Models | Federico Baldassarre</title><link>https://baldassarrefe.github.io/tags/video-world-models/</link><atom:link href="https://baldassarrefe.github.io/tags/video-world-models/index.xml" rel="self" type="application/rss+xml"/><description>Video World Models</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 15 Jul 2025 00:00:00 +0000</lastBuildDate><image><url>https://baldassarrefe.github.io/media/icon_hu_17b72d8c15e8386d.png</url><title>Video World Models</title><link>https://baldassarrefe.github.io/tags/video-world-models/</link></image><item><title>Back to the Features: DINO as a Foundation for Video World Models</title><link>https://baldassarrefe.github.io/publications/dino-world-2025/</link><pubDate>Tue, 15 Jul 2025 00:00:00 +0000</pubDate><guid>https://baldassarrefe.github.io/publications/dino-world-2025/</guid><description>&lt;p&gt;Given past frames, the model can predict future DINOv2 features autoregressively.
+How well does it do? It depends on the objects in motion and the context provided.&lt;/p&gt;
+&lt;p&gt;In the video below, the model can observe the taxi trajectory for long enough to predict that it will turn right.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://baldassarrefe.github.io/publications/dino-world-2025/autoregressive_taxi_10.png"
+alt="Autoregressive prediction of DINO-world with 10 frames of context. Top row: ground-truth video. Middle row: per-frame DINOv2 features. Bottom row: autoregressive predictions of DINO-world."&gt;&lt;figcaption&gt;
+&lt;p&gt;Autoregressive prediction of DINO-world with 10 frames of context. Top row: ground-truth video. Middle row: per-frame DINOv2 features. Bottom row: autoregressive predictions of DINO-world.&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;On the contrary, when given a too few frames, the model predicts that the taxi will continue straight.
+The blurry features towards the end are an artifact of the model&amp;rsquo;s uncertainty about the future due to the ambiguous context.&lt;/p&gt;
+&lt;figure&gt;&lt;img src="https://baldassarrefe.github.io/publications/dino-world-2025/autoregressive_taxi_4.png"
+alt="Autoregressive prediction of DINO-world with only 4 frames of context. Top row: ground-truth video. Middle row: per-frame DINOv2 features. Bottom row: autoregressive predictions of DINO-world."&gt;&lt;figcaption&gt;
+&lt;p&gt;Autoregressive prediction of DINO-world with only 4 frames of context. Top row: ground-truth video. Middle row: per-frame DINOv2 features. Bottom row: autoregressive predictions of DINO-world.&lt;/p&gt;
+&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;hr&gt;
+&lt;p&gt;&lt;span style="font-size: .8rem"&gt;An early version of this work, without the action-conditioned fine-tuning and the planning tasks,
+was presented at the ICML 2025 Workshop on
+.&lt;/span&gt;&lt;/p&gt;</description></item></channel></rss>
